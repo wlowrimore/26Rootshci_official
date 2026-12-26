@@ -15,7 +15,7 @@ const specs = [
   ["Fingerboard", "Rosewood"],
   ["Pickups", "Stock (upgrade quoted to your preference)"],
   ["Weight", "7.4 lbs"],
-  ["Finish", "Green mica Polycrylic; deep blue mica neck back"],
+  ["Finish", "Green mica over Tricorn Black; deep blue mica neck back"],
   ["Includes", "Gig bag"],
 ];
 
@@ -34,6 +34,14 @@ export default function ForSale() {
           down. Green mica over Tricorn Black, a deep sparkly blue neck back,
           and a handmade bookmatched spalted pickguard and control plate no
           two pieces of wood will ever repeat.
+        </p>
+        <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-[#d8cbb2]">
+          She didn&apos;t start as a run-of-the-mill Jazz-style body, either.
+          Before finish ever touched her, the horn carves were beveled out by
+          hand, every edge soft-rounded, and a slight body carve and leg
+          carve worked into the front — the details that give her a higher-end
+          look and a more comfortable feel against you, on the strap or on
+          your knee.
         </p>
 
         <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
