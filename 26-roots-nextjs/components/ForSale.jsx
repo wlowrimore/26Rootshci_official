@@ -31,7 +31,7 @@ export default function ForSale() {
           The first bass in The Local line: planted in Nashville, built for the
           local working player. A step-up instrument with real playability —
           take her to the gig, or keep her as the backup that never lets you
-          down. Green mica over Tricorn Black, a deep sparkly blue neck back,
+          down. Green mica Polycrylic, a deep sparkly blue neck back,
           and a handmade bookmatched spalted pickguard and control plate no
           two pieces of wood will ever repeat.
         </p>
