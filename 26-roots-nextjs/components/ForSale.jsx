@@ -1,0 +1,93 @@
+import Image from "next/image";
+
+const photos = [
+  { src: "/images/local-j4-front.jpg", alt: "The Local J4 bass in green mica with spalted pickguard, full front view on dark charcoal" },
+  { src: "/images/local-j4-angle.jpg", alt: "The Local J4 body at an angle, spalted pickguard and chrome hardware" },
+  { src: "/images/local-j4-pickups.jpg", alt: "Close-up of The Local J4 pickups and spalted pickguard figure" },
+  { src: "/images/local-j4-headstock.jpg", alt: "The Local J4 green mica headstock with chrome tuners" },
+  { src: "/images/local-j4-back.jpg", alt: "Back of The Local J4, deep blue neck against green mica body" },
+];
+
+const specs = [
+  ["Scale", '34"'],
+  ["Body", "Mahogany"],
+  ["Neck", "Maple"],
+  ["Fingerboard", "Rosewood"],
+  ["Pickups", "Stock (upgrade quoted to your preference)"],
+  ["Weight", "7.4 lbs"],
+  ["Finish", "Green mica Polycrylic; deep blue mica neck back"],
+  ["Includes", "Gig bag"],
+];
+
+export default function ForSale() {
+  return (
+    <section id="for-sale" className="bg-[#1c1c1e] text-[#f5ecdc]">
+      <div className="mx-auto max-w-5xl px-6 py-14">
+        <p className="text-sm font-bold uppercase tracking-[0.2em] text-brass">
+          First instrument for sale
+        </p>
+        <h2 className="mt-2 text-4xl font-bold">The Local J4 — Emerald Mica</h2>
+        <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-[#d8cbb2]">
+          The first bass in The Local line: planted in Nashville, built for the
+          local working player. A step-up instrument with real playability —
+          take her to the gig, or keep her as the backup that never lets you
+          down. Green mica over Tricorn Black, a deep sparkly blue neck back,
+          and a handmade bookmatched spalted pickguard and control plate no
+          two pieces of wood will ever repeat.
+        </p>
+
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          {photos.map((p, i) => (
+            <div
+              key={p.src}
+              className={`relative overflow-hidden rounded-xl ${i === 0 ? "col-span-2 row-span-2 aspect-[3/4] sm:col-span-1 lg:col-span-1" : "aspect-[3/4]"}`}
+            >
+              <Image
+                src={p.src}
+                alt={p.alt}
+                fill
+                className="object-cover"
+                sizes="(max-width: 640px) 50vw, 20vw"
+              />
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-10 grid gap-8 md:grid-cols-2">
+          <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-[15px]">
+            {specs.map(([k, v]) => (
+              <div key={k} className="contents">
+                <dt className="font-bold text-brass">{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <div>
+            <p className="text-lg text-[#a99a7d]">
+              Listed <span className="line-through">$698</span>
+            </p>
+            <p className="text-5xl font-bold">$575</p>
+            <p className="mt-2 text-[15px] text-[#d8cbb2]">
+              Gig bag included. Local pickup in Nashville, or shipped.
+              Pickup upgrades quoted based on your preference — message us
+              before purchase.
+            </p>
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              className="mt-6 w-full cursor-not-allowed rounded-full bg-[#4a4a4e] px-8 py-4 text-lg font-bold text-[#b9b9be] opacity-70 sm:w-auto"
+            >
+              Buy — Available January 1, 2027
+            </button>
+            <p className="mt-3 text-sm text-[#a99a7d]">
+              Becoming available January 1, 2027. Join the build list below
+              and you&apos;ll hear it first when she goes live.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
