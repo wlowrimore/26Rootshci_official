@@ -7,7 +7,7 @@ export default function CustomBuilds() {
         in your head — the woods, the scale, the feel — and we&apos;ll design
         it together.
       </p>
-      <a href="#list" className="mt-6 inline-block rounded-full bg-accent px-7 py-3 text-white transition hover:bg-[#74491f]">
+      <a href="mailto:support@26rootshci.com?subject=Custom%20build%20inquiry" className="mt-6 inline-block rounded-full bg-accent px-7 py-3 text-white transition hover:bg-[#74491f]">
         Start a Conversation
       </a>
     </section>
