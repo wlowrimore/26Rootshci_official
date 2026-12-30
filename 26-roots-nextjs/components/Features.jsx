@@ -1,7 +1,7 @@
 const features = [
   {
     title: "My own designs",
-    body: "including a meatier 5-string Jazz-style body, 36″ scale, 24 frets, shaped until it was exactly right.",
+    body: "including a meatier 5-string Jazz-style body, 34″ scale, 24 frets, shaped until it was exactly right.",
   },
   {
     title: "Exotic tops over a laminate layer",

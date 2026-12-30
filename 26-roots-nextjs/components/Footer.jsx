@@ -16,6 +16,9 @@ export default function Footer() {
         <span>·</span>
         <a href="https://www.youtube.com/@26rootshci" target="_blank" rel="noreferrer" className="text-accent hover:underline">YouTube</a>
       </p>
+      <p className="mt-3">
+        <a href="mailto:support@26rootshci.com" className="text-accent hover:underline">support@26rootshci.com</a>
+      </p>
     </footer>
   );
 }

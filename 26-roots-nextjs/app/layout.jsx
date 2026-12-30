@@ -9,13 +9,13 @@ export const metadata = {
     template: "%s | 26 Roots Handcrafted Instruments",
   },
   description:
-    "Handcrafted bass guitars built one at a time in Nashville, Tennessee by William Lowrimore. Original 36-inch scale 5-string designs, exotic tops over laminate, custom builds. Memphis roots. Nashville built.",
+    "Handcrafted bass guitars built one at a time in Nashville, Tennessee by William Lowrimore. Original 34-inch scale 5-string designs, exotic tops over laminate, custom builds. Memphis roots. Nashville built.",
   keywords: [
     "handcrafted bass guitar",
     "custom bass guitar Nashville",
     "luthier Nashville Tennessee",
     "5-string bass",
-    "36 inch scale bass",
+    "34 inch scale bass",
     "handmade bass guitar",
     "26 Roots",
   ],

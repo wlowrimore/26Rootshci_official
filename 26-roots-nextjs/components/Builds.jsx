@@ -5,7 +5,7 @@ const builds = [
     src: "/images/walnut-5string.webp",
     alt: "26 Roots 5-string design, figured black walnut top",
     title: "The 26 Roots 5-String",
-    body: "36″ scale, 24 frets, deep access scoop. Highly figured black walnut over a red fiber laminate and mahogany core. (Design rendering)",
+    body: "34″ scale, 24 frets, deep access scoop. Highly figured black walnut over a red fiber laminate and mahogany core. (Design rendering)",
   },
   {
     src: "/images/spalted-5string.webp",
@@ -17,7 +17,7 @@ const builds = [
     src: "/images/neck-in-progress.jpg",
     alt: "Laminated walnut and maple neck in progress",
     title: "In Progress Now",
-    body: "Laminated walnut-and-maple neck, truss-rod channel routed dead center, Bolivian rosewood fingerboard next.",
+    body: "Laminated walnut-and-maple neck, Bolivian rosewood fingerboard glued and taper measured to the thousandth — cutting the neck to taper is next.",
   },
 ];
 
