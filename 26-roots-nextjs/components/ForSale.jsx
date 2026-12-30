@@ -15,7 +15,7 @@ const specs = [
   ["Fingerboard", "Rosewood"],
   ["Pickups", "Stock (upgrade quoted to your preference)"],
   ["Weight", "7.4 lbs"],
-  ["Finish", "Green mica over Tricorn Black; deep blue mica neck back"],
+  ["Finish", "Green mica Polycrylic; deep blue mica neck back"],
   ["Includes", "Gig bag"],
 ];
 
