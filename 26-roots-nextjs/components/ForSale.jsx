@@ -77,21 +77,23 @@ export default function ForSale() {
             </p>
             <p className="text-5xl font-bold">$575</p>
             <p className="mt-2 text-[15px] text-[#d8cbb2]">
-              Gig bag included. Local pickup in Nashville, or shipped.
+              Gig bag included. Free local pickup in Nashville, or insured
+              shipping for a flat $75 anywhere in the continental US.
               Pickup upgrades quoted based on your preference — message us
               before purchase.
             </p>
-            <button
-              type="button"
-              disabled
-              aria-disabled="true"
-              className="mt-6 w-full cursor-not-allowed rounded-full bg-[#4a4a4e] px-8 py-4 text-lg font-bold text-[#b9b9be] opacity-70 sm:w-auto"
+            <a
+              href="https://buy.stripe.com/bJecN5gTW7Zc3x392Efbq01"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-block w-full rounded-full bg-[#c9a86a] px-8 py-4 text-center text-lg font-bold text-[#1c1c1e] transition hover:bg-[#d8bc82] sm:w-auto"
             >
-              Buy — Available January 1, 2027
-            </button>
+              Buy the Local J4 — $575
+            </a>
             <p className="mt-3 text-sm text-[#a99a7d]">
-              Becoming available January 1, 2027. Join the build list below
-              and you&apos;ll hear it first when she goes live.
+              One of one. Secure checkout by Stripe — choose free Nashville
+              pickup or $75 insured shipping at checkout. Sales tax
+              calculated at checkout where it applies.
             </p>
           </div>
         </div>
